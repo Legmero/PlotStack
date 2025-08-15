@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlotStack</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search" />
+</head>
+<style>
+    .row {
+      display: flex; /* centers the search bar horizontally */
+      padding: 15px 0; /* add vertical space if needed */
+      background-color:#2B2F3A; /* optional background to visualize the row */
+    }
+    .search{ /*Crearea seach barului*/
+        --padding:14px ;
+        width: max-content;
+        display:flex;
+        align-items: center;
+        padding:var(--padding);
+        border-radius: 28px;
+        background: White;
+        width: 900px;
+        transition: box-shadow 0.25s ;
+    } 
+    .search:focus-within{
+        box-shadow:0 0 2px rgba(0,0,0,0.75)
+    }
+    .search-input{
+        font-size: 16px;
+        font-family: 'Lexend',sans-serif;
+        color: #fdfdfd;
+        margin-left:var(--padding);
+        outline: none;
+        background: transparent;
+        border: none;
+        width: 400px;
+        flex: 1;
+    }
+
+    .search-input::placeholder{
+        color: rgba(0,0,0,0.25);
+    }
+    .search-icon {
+      color: white;
+    }
+    .tema{
+        background-color: #7d91a8;
+        display: flex;
+        align-items:flex-start;
+        justify-items:center;
+        padding: 40px;
+        width: 90%;
+    }
+    .container {
+      display: flex;
+      align-items: flex-start; /* aligns items at the top */
+      background-color: #2B2F3A;
+    }
+    .button{
+        font-size: 150%;
+        background-color: #2B2F3A;
+        color: white;
+        border: none;
+    }
+    .button1{
+        font-size: 150%;
+        background-color: #3A3F4B;
+        color: white;
+        border: none;
+        text-decoration: none;
+    }
+    .content{
+        background-color: #7d91a8;
+        width: 90%;
+        justify-content: center;
+        display: flex;
+        border-radius: 5px;
+    }
+</style>
+<body bgcolor="#1A1F36">
+    <table div class="container" class="tema" style="width: 100%;">
+        <tr>
+            <Td style="color: white;font-size: 230%;width: 500px;"><button class="button"><a href="PlotStack.html" style="text-decoration: none; color: white;">PlotStack</a></button></Td>
+            <td style="width: 1380px;">
+                <div class="row">
+                    <form align="center">
+                        <div class="search">
+                            <span class="search-icon material-symbols-outlined"></span>
+                            <input class="search-input" type="search" name="" placeholder="Search Product"></input>
+                        </div>
+                    </form>
+                </div>
+            </td>
+            <td width="120px"><img src="Cos.png" width="70px" height="70px"></td>
+            <td><img src="SignInIcon.png" width="70px" height="70px" ></td>
+        </tr>
+    </table>
+    <table width="100%" style="display: flex;align-items: flex-start;background-color:#3A3F4B ;">
+        <tr>
+            <td><button class="button1">All</button></td>
+            <td><button class="button1">Today's Deal</button></td>
+            <Td><button class="button1">Gift Cards</button></Td>
+            <Td><button class="button1">Sell</button></Td>
+        </tr>
+    </table>
+    <table class="content" align="center" >
+    <tr>
+        <td>
+            <div class="tema">
+        <img src="shadow-slave.webp" width="350px" height="550px" style="border-radius: 10px;">
+        <table>
+            <tr>
+                <td style="color: black;font-size: 200%;">Shadow Slave(Volume 5) - Dread Night</td>    
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 120%;">Author:Guiltythree</td>
+            </tr> 
+            <tr>
+                <td style="color: rgb(221, 207, 6);font-size: 120%;">Rating:4.6/5</td>
+            </tr>
+            <tr>
+                <td><hr></td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 300%;">Summary:</td>
+            </tr>
+            <tr>
+                <td style="font-size: 140%;">Growing up in poverty, Sunny never expected anything good from life. 
+However, even he did not anticipate being chosen by the Nightmare Spell and becoming one of the Awakened 
+- an elite group of people gifted with supernatural powers. Transported into a ruined magical world,
+he found himself facing against terrible monsters - and other Awakened - in a deadly battle of survival.
+What's worse, the shadow powers he received happened to possess a small, but potentially fatal side effect...</td>
+            </tr>
+            <tr>
+                <td><hr></td>
+            </tr>
+            <tr>
+                <Td>
+                    <table>
+                        <tr>
+                            <td width="300px" style="color: black;font-size: 150%;">Volume 5/10</td>
+                            <td width="300px" style="color: black;font-size: 150%;">Language</td>
+                            <TD style="color: black;font-size: 150%;">Publication Date</TD>
+                        </tr>
+                        <tr>
+                            <td style="padding-left: 30px;"><img src="book.png" width="50px" height="50px"></td>
+                            <td style="padding-left: 25px;"><img src="globe.png" width="50px" height="50px"></td>
+                            <td style="padding-left: 70px;"><img src="Calendar.png" width="50px" height="50px"></td>
+                        </tr>
+                        <tr>
+                            <td style="padding-left: 10px;">Shaodw Slave</td>
+                            <td style="padding-left: 25px;">English</td>
+                            <TD style="padding-left: 50px;">25 July 2023</TD>
+                        </tr>
+                    </table>
+                </Td>
+            </tr>
+            <tr>
+                <td><hr></td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 300%;">Product Details:</td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 170%;"><b>Author :</b>  Guiltythree</td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 170%;"><b>Publisher :</b>  WebNovel</td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 170%;"><b>Publication Date :</b>  25 July 2023</td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 170%;"><b>Language :</b>  English</td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 170%;"><b>File Size :</b>  888KB</td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 170%;"><b>Simultaneous device usage :</b> unlimited</td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 170%;"><b>Screen Reader :</b> Supported</td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 170%;"><b>X-Ray :</b> Not Enabled</td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 170%;"><b>Volume 5 of 10 :</b> Shadow Slave - Dread Night</td>
+            </tr>
+            <tr>
+                <td style="color: black;font-size: 170%;"><b>Customer Reviews :</b> 4.6/5</td>
+            </tr>
+        </table>
+        <table width="100%" style="padding-top: 60px;padding-left: 40px;">
+            <tr>
+                <td style="color: black;font-size: 200%;">7.99$</td>
+            </tr>
+            <tr>
+                <td><button style="color: #000000;font-size: 200%;border:5px;background-color: #C9A75D;border-radius: 10px;padding-left: 5px;">Purchase Now</button></td>
+            </tr> 
+            <tr>
+                <td>By placing an order, you're purchasing a content license & agreeing to Terms of Use</td>
+            </tr>
+        </table>
+        </div>
+    </td>
+</tr>
+</table>
+</body>
+</html>
